@@ -32,7 +32,8 @@ export function createApp() {
   app.use(
     cors({
       origin: [
-        env.clientUrl,
+        'https://bglcart.onrender.com',
+        // env.clientUrl,
         'http://localhost:5173',
         'http://127.0.0.1:5173',
       ],
